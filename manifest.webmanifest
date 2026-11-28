@@ -1,0 +1,16 @@
+{
+  "name": "Between the Pages",
+  "short_name": "Between Pages",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#FBFDF7",
+  "theme_color": "#C2B500",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
